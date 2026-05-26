@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniVision — Modern University Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="brand" href="#">
+                <img class="logo" src="assets/images/logo.svg" alt="UniVision logo">
+                <span>UniVision</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#photo">Campus</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-section" id="home">
+            <div class="hero-copy">
+                <span class="eyebrow">Inspiring campus connections</span>
+                <h1>Designed for modern students and welcoming campus life.</h1>
+                <p>Launch a stylish university homepage with bold gradients, glass cards, and a premium photo highlight section.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#features">Discover more</a>
+                    <a class="btn btn-secondary" href="#contact">Get started</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <span class="badge">Live</span>
+                    <h2>Learn with clarity</h2>
+                    <p>An elegant digital campus experience makes it easy for students to find information, events, and resources.</p>
+                    <div class="visual-stats">
+                        <div><strong>120+</strong> programs</div>
+                        <div><strong>24/7</strong> support</div>
+                    </div>
+                </div>
+                <div class="glow-ring"></div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="photo-highlight" id="photo">
+            <div class="photo-preview">
+                <img src="assets/images/campus-photo.svg" alt="Campus spotlight photo">
+            </div>
+            <div class="photo-copy">
+                <span class="eyebrow">Featured campus</span>
+                <h2>Showcase real campus life with rich visuals.</h2>
+                <p>Use a photo-focused layout to highlight your university’s atmosphere, community energy, and learning spaces.</p>
+                <a class="btn btn-secondary" href="#contact">Book a tour</a>
+            </div>
+        </section>
+
+        <section class="features" id="features">
+            <div class="section-intro">
+                <span>Why UniVision</span>
+                <h2>Premium design for higher education websites</h2>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Engaging storytelling</h3>
+                    <p>Organize your content with sections that show programs, student life, and campus highlights.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>Bold visual style</h3>
+                    <p>Soft gradients, glassmorphism, and neat spacing create a memorable first impression.</p>
+                </article>
+                <article class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Responsive experience</h3>
+                    <p>Fast-loading responsive pages that adapt beautifully from desktop to mobile.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="testimonial-section">
+            <div class="section-intro">
+                <span>Student voices</span>
+                <h2>Real stories from campus leaders.</h2>
+            </div>
+            <div class="testimonial-grid">
+                <article class="testimonial-card">
+                    <p>“UniVision gave our campus website a fresh, modern feel. The layout makes it easy for students to find what they need in seconds.”</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">S</div>
+                        <div>
+                            <strong>Sara Kim</strong>
+                            <span>Student ambassador</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p>“The responsive design looks amazing on mobile and desktop. Our open-house visitors love the clean sections and vibrant style.”</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">J</div>
+                        <div>
+                            <strong>Josh Patel</strong>
+                            <span>Campus outreach</span>
+                        </div>
+                    </div>
+                </article>
+                <article class="testimonial-card">
+                    <p>“A strong homepage is essential for recruiting new students. This design feels premium and welcoming at the same time.”</p>
+                    <div class="testimonial-author">
+                        <div class="avatar">M</div>
+                        <div>
+                            <strong>Mia Lopez</strong>
+                            <span>Creative director</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="section-intro">
+                <span>Get in touch</span>
+                <h2>Contact admissions and start your campus journey.</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-copy">
+                    <p>Ask about campus visits, programs, scholarships, or any questions you have about student life.</p>
+                    <div class="contact-highlights">
+                        <div>
+                            <strong>+233 500 493 363</strong>
+                            <span>Call anytime</span>
+                        </div>
+                        <div>
+                            <strong>kojorichlord2@gmail.com</strong>
+                            <span>Email support</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <label>
+                        Name
+                        <input type="text" name="name" placeholder="Your name" required>
+                    </label>
+                    <label>
+                        Email
+                        <input type="email" name="email" placeholder="Your email" required>
+                    </label>
+                    <label>
+                        Message
+                        <textarea name="message" rows="5" placeholder="Tell us what you need"></textarea>
+                    </label>
+                    <button class="btn btn-primary" type="submit">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 UniVision. Designed for modern student engagement.</p>
+    </footer>
+</body>
+</html>
